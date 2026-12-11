@@ -23,7 +23,7 @@
 		"@nx/web": "24.1.1",
 		"lefthook": "2.3.2",
 		"nx": "24.1.1",
-		"vite": "8.4.1",
+		"vite": "8.4.2",
 		"vitest": "5.1.2"
 	},
 	"packageManager": "npm@12.2.3",
